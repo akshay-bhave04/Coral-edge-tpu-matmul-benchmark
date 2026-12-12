@@ -43,9 +43,9 @@ The benchmark calculates the execution time for a matrix multiplication of size 
 
 | Device | Matrix Size | Avg Latency (ms) |
 | :--- | :--- | :--- |
-| **Intel CPU** | $SIZE$ | 811.8787 ms |
-| **Intel CPU using Tensorflow** | $SIZE$ | 24.1737 ms |
-| **Edge TPU** | $SIZE$ | 1.6163 ms|
+| **Intel CPU** | 1000x1000 | 811.8787 ms |
+| **Intel CPU using Tensorflow** | 1000x1000 | 24.1737 ms |
+| **Edge TPU** | 1000x1000 | 1.6163 ms|
 
 ---
 
